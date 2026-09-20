@@ -25,7 +25,7 @@ Attention Heads: 4
 Transformer Blocks:4  
 Patch Size: 7×7
 
-# Backpropagation From Scratch 🧠
+# Backpropagation From Scratch
 <img src="backpropogation.png" width="500">
 This repository is my implementation of backpropagation and a simple neural network from scratch using Python.
 
