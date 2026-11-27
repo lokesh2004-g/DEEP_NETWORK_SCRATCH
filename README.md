@@ -1,6 +1,6 @@
 #  DEEP_NETWORK_SCRATCH
 
-A hands-on deep learning repository where I build and experiment with different **neural network architectures using PyTorch.
+A hands-on deep learning repository where I build and experiment with different neural network architectures using PyTorch.
 
 The main goal of this repository is to understand how deep learning models work internally by implementing, training, and experimenting with different architectures.
  ##  Vision Transformer (ViT)
@@ -9,8 +9,8 @@ Implemented a Vision Transformer from scratch using PyTorch for MNIST classifica
 
 ### Implementation
 - Split images into 7×7 patches using `Conv2d`
-- Convert patches into 64-dimensional embeddings**
-- Added learnable CLS token and positional embeddings**
+- Convert patches into 64-dimensional embeddings
+- Added learnable CLS token and positional embeddings
 - Implemented Transformer Encoder blocks** with:
   - Multi-Head Self Attention
   - Layer Normalization
