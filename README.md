@@ -17,9 +17,9 @@ Implemented a Vision Transformer from scratch using PyTorch for MNIST classifica
   - MLP
   - Residual Connections
 - Added an MLP classification head
-- Trained the model using Adam optimizer and **Cross-Entropy Loss**
+- Trained the model using Adam optimizer and Cross-Entropy Loss
 
-Dataset:** MNIST  
+Dataset: MNIST  
 Embedding Dimension: 64  
 Attention Heads: 4  
 Transformer Blocks:4  
